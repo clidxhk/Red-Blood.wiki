@@ -1,4 +1,4 @@
-## 赤血 Wiki
+# 赤血 Wiki
 
 欢迎来到 `赤血（Red Blood）` 的世界观 Wiki。
 
